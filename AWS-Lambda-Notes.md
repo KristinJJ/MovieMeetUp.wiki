@@ -1,0 +1,1 @@
+Info on how to use Docker locally to test out AWS Lambda functions [here](https://aws.amazon.com/blogs/compute/jump-starting-your-serverless-development-environment/).
