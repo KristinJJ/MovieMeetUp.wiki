@@ -51,3 +51,8 @@ Browser (Angular) -> (REST API) -> AWS Lambda -> Datastore (NoSQL/DynamoDB)
   * Who does what?
   * How is work managed? 
   * Design tools: miro.com (wireframes/architecture)
+
+* Goals for the week
+  * Research Lambda and DynamoDB
+  * IMDb API - make some calls and get data out
+  * 
