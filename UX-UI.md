@@ -1,0 +1,7 @@
+[Miro Board](https://miro.com/app/board/o9J_l7nVIrU=/)
+
+* First Draft considerations: 
+  * Do we need to have the functionality to display movies by categories?
+  * Would showing trailers take up more data vs showing pictures?
+
+
