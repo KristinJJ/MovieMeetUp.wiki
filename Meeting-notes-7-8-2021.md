@@ -16,4 +16,6 @@ Ideas:
 Next Steps:
 * Add Menu to first draft of Wireframe on Miro
 * Get IMDb API call to work
-* Then work on Angular components to sort the movies
+* Work on Angular components to sort the movies
+* Add Cypress testing 
+  * Use Docker image for testing?
