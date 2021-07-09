@@ -12,10 +12,12 @@ Ideas:
   * [API Gateway Lambda Authorizers](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html)
 * Email notifications to host and/or attendees? 
   * Amazon Simple Email Service has free tier! [Amazon Simple Email Service](https://aws.amazon.com/ses/)
+* Workflow
+  * Can switch on tasks from week to week for fresh eyes
 
 Next Steps:
-* Add Menu to first draft of Wireframe on Miro
-* Get IMDb API call to work
-* Work on Angular components to sort the movies
-* Add Cypress testing 
-  * Use Docker image for testing?
+* Add Menu to first draft of Wireframe on Miro - Kristin
+* Get IMDb API call to work - Mike
+* Work on Angular components to sort the movies - Kristin
+* Add Cypress testing - Kristin
+  * Use Docker image for testing? [Docker for Cypress](https://docs.cypress.io/examples/examples/docker#Images)
