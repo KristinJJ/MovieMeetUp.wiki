@@ -23,4 +23,5 @@ Next Steps:
   * Ask Dan from Floop about their cypress testing
   * Use Docker image for testing? [Docker for Cypress](https://docs.cypress.io/examples/examples/docker#Images)
 * Single Docker command to host Angular, Cypress, Lambda
-  
+* Scheduled weekly meeting for beginning of week
+* Will start with Slack bot Stand-Ups 
