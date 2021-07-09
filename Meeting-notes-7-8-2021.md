@@ -19,5 +19,8 @@ Next Steps:
 * Add Menu to first draft of Wireframe on Miro - Kristin
 * Get IMDb API call to work - Mike
 * Work on Angular components to sort the movies - Kristin
-* Add Cypress testing - Kristin
+* Add Cypress testing - Mike, Kristin
+  * Ask Dan from Floop about their cypress testing
   * Use Docker image for testing? [Docker for Cypress](https://docs.cypress.io/examples/examples/docker#Images)
+* Single Docker command to host Angular, Cypress, Lambda
+  
