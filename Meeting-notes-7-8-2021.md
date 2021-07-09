@@ -24,4 +24,4 @@ Next Steps:
   * Use Docker image for testing? [Docker for Cypress](https://docs.cypress.io/examples/examples/docker#Images)
 * Single Docker command to host Angular, Cypress, Lambda
 * Scheduled weekly meeting for beginning of week
-* Will start with Slack bot Stand-Ups 
+* Will start Slack bot Stand-Ups 
