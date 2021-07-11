@@ -136,7 +136,7 @@ In the above example, the compnent has stored the information in a `Movie` varia
     </div>
     ```
 
-###Updating `environments` variable with API key and adding to `.gitignore`
+### Updating `environments` variable with API key and adding to `.gitignore`
 * In `src/environments/environment.ts`, update the code with the following:
     ```
     export const environment = {
