@@ -1,4 +1,4 @@
-## IMDb API information
+## IMDb API Research
 ***
 
 rapidapi.com has a link talking about how to implement their imdb API here: [How to use the IMDb API](https://rapidapi.com/blog/how-to-use-imdb-api/)
@@ -20,3 +20,8 @@ What may be of more interest is rapidapi's API for [Entertainment Data Hub](http
 ### Code Implementation
 * Code snippets from Endpoint experiements are available in a variety of code languages, but I ran into Typescript issues with node.js and JavaScript variants.
 * (7/7/21) Translating the api return to an indexable array for targeting of specific attributes is currently proving elusive. 
+
+### API Update
+* proceeding with a different api, found by Kristin: https://imdb-api.com/
+* * implementing API calls is cleaner, no additional header information required
+* * movie details information is more inclusive of the elements we are desiring
