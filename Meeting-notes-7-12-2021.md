@@ -5,6 +5,7 @@
 # Discussion
 * Branching conventions
 * Branch naming conventions? (initials-issueNumber)
+* Retrospective
 
 # Next Steps
 * Create PRs to merge branches (new-api-testing and movie-ranking) into Main branch
