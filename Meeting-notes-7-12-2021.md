@@ -22,3 +22,14 @@
   * Displaying the result
   * (stretch goal) saving the list in a database
   * (stretch goal) displaying a more dynamic list of movies
+
+# Proposed Data Model
+`[
+	{ eventId: "asdfasdf",
+	  movies: [ movieIds, ... ],
+	  //invitees: [ userId, ... ],
+	  rank: [
+	  	{ userId: "", rankedMovies: [ movieIds, ... ] },
+	  ]	
+	}
+]`
