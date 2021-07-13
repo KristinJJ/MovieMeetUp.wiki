@@ -24,7 +24,8 @@
   * (stretch goal) displaying a more dynamic list of movies
 
 # Proposed Data Model
-`[
+```
+[
 	{ eventId: "asdfasdf",
 	  movies: [ movieIds, ... ],
 	  //invitees: [ userId, ... ],
@@ -32,4 +33,4 @@
 	  	{ userId: "", rankedMovies: [ movieIds, ... ] },
 	  ]	
 	}
-]`
+]
