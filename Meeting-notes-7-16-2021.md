@@ -5,7 +5,10 @@
 
 # Discussion/things done during the meeting
 * Fixed .gitignore with assistance from Mentor Richard (git now ignores environment file)
-
+* Event component
+* Jest
+* NoSQL AWS Workbench
+* Move UI testing to backburner for now
 
 # Next Steps
 * Save API call data (once a day?) so that there doesn't need to be new API call every time it recompiles
