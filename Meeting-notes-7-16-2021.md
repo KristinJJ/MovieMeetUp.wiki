@@ -3,7 +3,8 @@
 * Added basic movie ranking based on indexes 
 * Added button to submit movie rankings
 
-# Discussion
+# Discussion/things done during the meeting
+* Fixed .gitignore with assistance from Mentor Richard (git now ignores environment file)
 
 
 # Next Steps
