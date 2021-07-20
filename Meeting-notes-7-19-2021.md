@@ -16,3 +16,4 @@
 # Next Steps
 * Hide access credentials (using aws credentials) 
 * Reading and writing to the database
+* Add Lambda functions
