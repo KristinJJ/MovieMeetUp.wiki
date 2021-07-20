@@ -11,6 +11,7 @@
   * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.settingup.html
   * https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
   * https://www.amazonaws.cn/en/cloudfront/
+  * https://aws.amazon.com/lambda/
 
 # Next Steps
 * Hide access credentials (using aws credentials) 
