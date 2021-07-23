@@ -8,10 +8,10 @@
 * EC2
 
 # Next Steps
+* [Lambdas with DynamoDB Tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html) 
+* Creating a list of movies to be returned for the event
+* Creating an event
 * Diagram our Document Database Tables
   * Event
   * Ranking
   * Movies
-* [Lambdas with DynamoDB Tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html) 
-* Creating a list of movies to be returned for the event
-* Creating an event
