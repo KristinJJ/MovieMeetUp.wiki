@@ -9,6 +9,7 @@
 
 # Next Steps
 * [Lambdas with DynamoDB Tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html) 
+* [API Gateway with Lambdas](https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started-with-lambda-integration.html) 
 * Creating a list of movies to be returned for the event
 * Creating an event
 * Diagram our Document Database Tables
