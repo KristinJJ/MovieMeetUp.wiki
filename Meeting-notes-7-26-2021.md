@@ -6,6 +6,7 @@
 * API Gateway for CORS (instead of Lambda function headers)
 * User authentication (AWS Cognito?)
 * Deployment (S3 Bucket?)
+* CloudFront?
 
 # Next Steps
 * Writing to DynamoDB
