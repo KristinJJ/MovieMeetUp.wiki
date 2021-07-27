@@ -7,9 +7,12 @@
 * User authentication (AWS Cognito?)
 * Deployment (S3 Bucket?)
 * CloudFront?
+* Writing data to DynamoDB
+  * Event data
+  * Updating the popMovies data once a day from IMDb-API?
 
 # Next Steps
-* Writing to DynamoDB
+* Writing Event data to DynamoDB 
 * Putting popMovies data into Angular Material Cards that are inside Angular Material Grid List 
   * Make responsive using CSS?
   * Have movie cards show they have been selected (edge highlighting? text changing?)
