@@ -8,13 +8,15 @@
 * [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/) to host in Docker locally to circumvent CORS issues 
 * UI enhancements
   * Make the movieCards the same size/dimensions, and have the movie posters inside the cards scale
+  * Searching through movies?
 * Slow loading of movie posters 
-  * Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for not) 
+  * Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for now) 
   * Lazy loading
 
 # Next Steps
 * Fix/get around CORS 
 * Host ID for Build an Event page
+* Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for now) 
 * Get Event data into an Event
 * Figure out how to invite people to rank movies in an Event
 * Showing the results of the multi-person ranking (ranked-choice?) 
