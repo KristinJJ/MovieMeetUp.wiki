@@ -16,6 +16,8 @@
 # Next Steps
 * Fix/get around CORS 
 * Host ID for Build an Event page
+  * (Now) String 
+  * (Later) Based on who is Logged in 
 * Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for now) 
   * Update Lambda function with two parameters (start item, quantity)
 * Get Event data into an Event
