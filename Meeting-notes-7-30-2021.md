@@ -4,7 +4,7 @@
 
 # Discussion
 * Host ID for Build an Event page
-* AWS CloudFront
+* [AWS CloudFront](https://aws.amazon.com/cloudfront/)
   * Hosting in Docker to circumvent CORS issues [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/)
 
 # Next Steps
