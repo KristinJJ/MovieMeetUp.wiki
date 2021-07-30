@@ -5,7 +5,7 @@
 # Discussion
 * Host ID for Build an Event page
 * [AWS CloudFront](https://aws.amazon.com/cloudfront/) to host in the cloud (not locally)
-* [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/) hosting in Docker to circumvent CORS issues 
+* [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/) to host in Docker to circumvent CORS issues 
 
 # Next Steps
 * Fix/get around CORS 
