@@ -17,6 +17,7 @@
 * Fix/get around CORS 
 * Host ID for Build an Event page
 * Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for now) 
+  * Update Lambda function with two parameters (start item, quantity)
 * Get Event data into an Event
 * Figure out how to invite people to rank movies in an Event
 * Showing the results of the multi-person ranking (ranked-choice?) 
