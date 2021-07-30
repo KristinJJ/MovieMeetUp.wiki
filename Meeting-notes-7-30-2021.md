@@ -6,7 +6,16 @@
 * Host ID for Build an Event page
 * [AWS CloudFront](https://aws.amazon.com/cloudfront/) to host in the cloud (not locally)
 * [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/) to host in Docker locally to circumvent CORS issues 
-* Make the movieCards the same size/dimensions, and have the movie posters inside the cards scale 
+* UI enhancements
+  * Make the movieCards the same size/dimensions, and have the movie posters inside the cards scale
+* Slow loading of movie posters 
+  * Scale back number of movies shown to 24(?) to circumvent slow loading of posters (for not) 
+  * Lazy loading
 
 # Next Steps
 * Fix/get around CORS 
+* Host ID for Build an Event page
+* Get Event data into an Event
+* Figure out how to invite people to rank movies in an Event
+* Showing the results of the multi-person ranking (ranked-choice?) 
+* Demo (10-15 minutes)
