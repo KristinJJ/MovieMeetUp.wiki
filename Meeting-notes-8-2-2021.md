@@ -11,7 +11,7 @@
     * Our code for values we create - ID
   * change eventMovies temporary variable, to differentiate from MovieEvent and MovieEvents?
 * DEMO
-* The MovieDatabase API
+* [The MovieDatabase API](https://developers.themoviedb.org/3/getting-started/introduction)
 
 # Next Steps
 * Create Service component to pull in Event info, so that both Home and Ranking page can access the MovieEvents
