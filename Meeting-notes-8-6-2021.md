@@ -15,4 +15,5 @@
 * Merge PRs
 * Remove extra things, make look pretty
 * DEMO!!!
+* Start filling out the CodeDay Labs Showcase page
 * Fix the Event information that is shown after clicking on an invite URL in the invite email
