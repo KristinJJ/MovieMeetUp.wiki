@@ -1,0 +1,15 @@
+# What we Did
+* Event specific movies populating the Ranking page
+* Lambdas add Ranking info to the DynamoDB Event Table
+* Email is able to be sent with Ranking page link (link is not working yet)
+
+# Discussion
+* How to show the Rankings/Final Rankings?
+* Adding Ranking to DynamoDB
+  * Automatically erase the Events after the Event date?
+  * Race conditions? [Atomic Counters](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html#WorkingWithItems.AtomicCounters)
+
+# Next Steps
+* Merge PRs
+* Remove extra things, make look pretty
+* DEMO!!!
