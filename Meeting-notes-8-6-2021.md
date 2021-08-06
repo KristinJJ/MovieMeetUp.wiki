@@ -9,6 +9,7 @@
   * Automatically erase the Events after the Event date?
   * Race conditions? [Atomic Counters](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html#WorkingWithItems.AtomicCounters)
 
+
 # Next Steps
 * Merge PRs
 * Remove extra things, make look pretty
