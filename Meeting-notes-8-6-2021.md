@@ -1,7 +1,7 @@
 # What we Did
 * Event specific movies populating the Ranking page
 * Lambdas add Ranking info to the DynamoDB Event Table
-* Email is able to be sent with Ranking page link (link is not working yet)
+* Email is able to be sent with Ranking page link (link is not correctly pulling in the movies yet)
 
 # Discussion
 * How to show the Rankings/Final Rankings?
