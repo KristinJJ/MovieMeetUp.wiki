@@ -14,6 +14,9 @@
   * AWS Cognito
 * Lazy Loading
 * CleanUp
+* TimeZones
+  * Passing user time to the Lambda function
+  * Having the check for the time in the Lambda
 
 # Next Steps 
 * (Bug) Fix where the Ranking page isn't showing up from email URL
