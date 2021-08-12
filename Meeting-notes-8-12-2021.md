@@ -5,4 +5,4 @@
 * Troubleshooting on getting the UserRankings to be accessible as an Object with properties
 
 # Next Steps
-* Continue to work on issues
+* Continue to work on issues assigned in project board
