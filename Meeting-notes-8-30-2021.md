@@ -1,7 +1,7 @@
 # What we Did
 * Cognito
 * Deployment 
-  * run ng build
+  * run "ng build" to create production files
   * AWS S3 - upload files for static site
   * Domain purchase
   * AWS Route 53 to connect Domain to AWS S3
