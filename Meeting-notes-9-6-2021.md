@@ -22,3 +22,4 @@
   * Invite emails
   * Remove buttons for FinalRankings
 * Update the Intro page description
+* MAKE THE APP LOOK PRETTY
