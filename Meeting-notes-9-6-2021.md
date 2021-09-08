@@ -1,4 +1,8 @@
 # What we Did
+* Fixed Login/Logout Links
+* Custom Favicon
+* Updated the movieCards with background color and taller size
+* Started implementing tie-breaker in getFinalRankings lambda function
 * Automated Deployment
   * GitHub Actions
   * S3 Bucket
