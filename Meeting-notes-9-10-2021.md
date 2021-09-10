@@ -3,6 +3,7 @@
 * Added header for Event page
 * Tell the User there is a tie
 * Fix the emptying of the selected movies array upon Event creation
+* Table for Home page
 
 # Discussion
 * Tour of current app
