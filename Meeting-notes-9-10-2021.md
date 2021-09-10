@@ -10,6 +10,7 @@
 * Fix getFinalRankings lambda to return the movieEvent if there are no userRankings
   * Tell the User there are no votes submitted when they go to view the FinalRankings page
 * Add expiration of DynamoDB Items
+* Sample images on Intro page?
 
 # Next Steps
 * Update Slide Deck!!
