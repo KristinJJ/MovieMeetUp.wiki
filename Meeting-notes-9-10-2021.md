@@ -7,8 +7,11 @@
 # Discussion
 * Tour of current app
 * Invalidating Objects for CloudFront
+* Fix getFinalRankings lambda to return the movieEvent if there are no userRankings
+  * Tell the User there are no votes submitted when they go to view the FinalRankings page
 * Add expiration of DynamoDB Items
 
 # Next Steps
 * Update Slide Deck!!
+* Update README.md!
 * Record Demo video!!
