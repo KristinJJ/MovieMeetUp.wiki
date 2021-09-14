@@ -5,6 +5,11 @@
 * Started updating Final Demo slide deck
 
 # Discussion
+* What to include in README.md 
+* Final Demo draft tour and review
+* What to focus on (scaling, security, breakpoints)
+* How to clarify Final Demo architecture slides
+* Cognito notifications for new users in User Pool
 
 # Next Steps
 * Finish updating Final Demo Slide Deck
