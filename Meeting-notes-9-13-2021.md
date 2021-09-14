@@ -10,3 +10,4 @@
 * Finish updating Final Demo Slide Deck
 * Record Final Demo on Thursday!
 * Upload Final Demo to CodeDay Labs Showcase page
+* Update CodeDay Labs Showcase page
